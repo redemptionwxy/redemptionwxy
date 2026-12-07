@@ -14,14 +14,13 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Hi there, I'm Xueyi Wang 👋
+# Hi there, I'm Dr. Xueyi Wang 👋
 
 Welcome to my GitHub!
 
 ![Profile Views](https://komarev.com/ghpvc/?username=redemptionwxy&style=for-the-badge&color=brightgreen)
 
 ## About Me
-- 🌱 I’m currently a Ph.D. Researcher at Cardiff University.
 - 🔭 Research Interests: Secure and resilient industrial control systems (ICS), Smart microgrids, and Explainable AI for security.
 - 🔬 Research Topics: 
 1. Secure & resilient ICS and smart microgrids — resilience modelling, fault diagnosis, and AI-driven defence for critical infrastructure
